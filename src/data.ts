@@ -7,6 +7,7 @@ export const INSTAGRAM = 'https://www.instagram.com/bhuvvi.01/'
 export type Project = { name: string; url: string; image: string; tags: string; text: string; repo?: string }
 export const projects: Project[] = [
   { name: 'Bhuvvi’s Pro 11', url: 'https://bhuvvis-pro-11.vercel.app', image: '/assets/p-pro11.jpg', tags: 'TypeScript · Next.js', text: 'Gym finder, workout tracker and AI meal scanner in one fitness app.' },
+  { name: 'Buddy Agent', url: 'https://buddy-agent-cyan.vercel.app', image: '/assets/p-buddy.jpg', tags: 'JavaScript · Node.js · Ollama', text: 'Personal AI agent you talk to from an iPhone while it works on your Mac. Try the sample-data demo.' },
   { name: 'Equilibrium', url: 'https://bhuvvis-pro-13.vercel.app', image: '/assets/p-equilibrium.jpg', tags: 'TypeScript · React · Tailwind CSS', text: 'Wellness landing page with liquid glass controls over a looping video.' },
   { name: 'Relay', url: 'https://web-production-f8878b55.up.railway.app', image: '/assets/p-relay.jpg', tags: 'TypeScript · Next.js · Redis', text: 'Webhook relay with signed delivery, retries, a dead-letter queue and one-click replay.', repo: 'webhook-relay-replay-engine' },
   { name: 'Prism', url: 'https://automated-competitive-intelligence.vercel.app', image: '/assets/p-prism.jpg', tags: 'Competitive intelligence', text: 'Competitor price tracking with markdown rules that protect profit margins.', repo: 'prism-competitive-intelligence' },

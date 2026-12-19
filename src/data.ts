@@ -6,8 +6,8 @@ export const INSTAGRAM = 'https://www.instagram.com/bhuvvi.01/'
 // To add a project: drop a 1440x900 screenshot in public/assets and add a line here.
 export type Project = { name: string; url: string; image: string; tags: string; text: string; repo?: string }
 export const projects: Project[] = [
-  { name: 'Bhuvvi’s Pro 11', url: 'https://bhuvvis-pro-11.vercel.app', image: '/assets/p-pro11.jpg', tags: 'TypeScript · Next.js', text: 'Gym finder, workout tracker and AI meal scanner in one fitness app.' },
   { name: 'Buddy Agent', url: 'https://buddy-agent-cyan.vercel.app', image: '/assets/p-buddy.jpg', tags: 'JavaScript · Node.js · Ollama', text: 'Personal AI agent you talk to from an iPhone while it works on your Mac. Try the sample-data demo.' },
+  { name: 'Bhuvvi’s Pro 11', url: 'https://bhuvvis-pro-11.vercel.app', image: '/assets/p-pro11.jpg', tags: 'TypeScript · Next.js', text: 'Gym finder, workout tracker and AI meal scanner in one fitness app.' },
   { name: 'Equilibrium', url: 'https://bhuvvis-pro-13.vercel.app', image: '/assets/p-equilibrium.jpg', tags: 'TypeScript · React · Tailwind CSS', text: 'Wellness landing page with liquid glass controls over a looping video.' },
   { name: 'OVRA', url: 'https://bhuvvis-pro-14.vercel.app', image: '/assets/p-ovra.jpg', tags: 'HTML · CSS · JavaScript', text: 'Animated landing page for a fictional athletic knitwear label, in one file with no libraries.' },
   { name: 'Lumen Roof', url: 'https://bhuvvi-pro-15.vercel.app', image: '/assets/p-lumen.jpg', tags: 'JavaScript · WebGL2', text: 'Solar hero page where a house sinks into live fog and returns in morning or night light.' },
